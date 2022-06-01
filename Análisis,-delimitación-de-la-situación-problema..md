@@ -1,1 +1,1 @@
-11
+Nosotros analizamos que los problemas de las mochilas es que son muy reducidos de espacio y nos dificulta encontrar las cosas mas pequeñas, y ahí veces ocurren accidentes con los líquidos que nos provocan daños a las cosas mas importantes.
