@@ -1,1 +1,1 @@
-m
+El problema es que los bolsos comunes son muy reducidos de espacio, también cuando llevamos líquidos en las mochilas se nos puede regar, manchar y traspasar al bolso provocando que el liquido nos dañe cosas importantes, en veces es muy difícil encontrar las cosas mas pequeñas como por ejemplo llaves, monedas y aretes.
