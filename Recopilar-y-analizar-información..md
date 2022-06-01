@@ -1,1 +1,1 @@
-jj
+Analizamos la información y nos dimos cuenta que este problema ocurre en la mayoría de mochilas y decidimos crear una mochila para mejorar todos estos problemas.
