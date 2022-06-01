@@ -1,1 +1,1 @@
-jj
+la solución de nuestro problema es crear una mochila mas grande, con varios compartimientos, con un panel solar y esta mochila va a estar cubierta de una tela impermeable.
