@@ -1,1 +1,1 @@
-kk
+Nuestra solución mas adecuada es crear una mochila mas amplia, con mas compartimientos para que cada cosa tenga su debido lugar, también decidimos ponerle a la mochila en la parte interior y exterior una tela impermeable para que los líquidos no traspasen , y también decidimos poner un panel solar en la parte exterior de la mochila para que cualquier tipo de dispositivo que necesite energía se pueda cargar en la mochila. 
